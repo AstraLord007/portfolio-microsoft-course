@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Portafolio de Desarrollador Web | Tu Nombre</title>
+    <meta name="description"
+        content="Portafolio personal de Tu Nombre, desarrollador web especializado en HTML, CSS y JavaScript.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cabecera -->
+    <header>
+        <button class="hamburger" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav role="navigation" aria-label="Menú principal" class="nav-menu">
+            <ul>
+                <li><a href="#about">Acerca de mí</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+        <h1>Mauricio</h1>
+        <p>Desarrollador Web</p>
+    </header>
+
+    <main>
+        <!-- Acerca de mí -->
+        <section id="about">
+            <h2>Acerca de mí</h2>
+            <p>
+                Soy un desarrollador web apasionado por crear sitios accesibles,
+                modernos y optimizados para SEO. Me gusta aprender nuevas tecnologías
+                y mejorar la experiencia del usuario.
+            </p>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="projects">
+            <h2>Proyectos</h2>
+
+            <article>
+                <h3>Proyecto 1</h3>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop"
+                        alt="Captura de pantalla del Proyecto 1, un sitio web corporativo">
+                    <figcaption>Sitio web corporativo desarrollado con HTML y CSS.</figcaption>
+                </figure>
+                <p>Descripción breve del proyecto y las tecnologías utilizadas.</p>
+            </article>
+
+            <article>
+                <h3>Proyecto 2</h3>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop"
+                        alt="Aplicación web interactiva del Proyecto 2">
+                    <figcaption>Aplicación web interactiva con JavaScript.</figcaption>
+                </figure>
+                <p>Descripción breve del proyecto y las tecnologías utilizadas.</p>
+            </article>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="skills">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>HTML5 semántico</li>
+                <li>CSS3 y diseño responsive</li>
+                <li>JavaScript</li>
+                <li>Accesibilidad web (WCAG)</li>
+                <li>SEO básico</li>
+                <li>Git y GitHub</li>
+            </ul>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contact">
+            <h2>Contacto</h2>
+
+            <form name="contact" aria-label="Formulario de contacto">
+                <div>
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div>
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div>
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Mauricio. Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
